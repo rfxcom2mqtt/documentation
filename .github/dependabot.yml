@@ -1,0 +1,24 @@
+version: 2
+updates:
+  - package-ecosystem: "npm_and_yarn"
+    directory: "/"
+    schedule:
+      interval: "weekly"
+    open-pull-requests-limit: 10
+    groups:
+      vuepress-dependencies:
+        patterns:
+          - "@vuepress/*"
+          - "vuepress*"
+          - "vue*"
+          - "mermaid"
+          - "markdownlint*"
+    ignore:
+      # VuePress 2 is still in release candidate; pin to stable rc until a
+      # non-rc release is available.
+      - dependency-name: "vuepress"
+        versions: [">=3.0.0"]
+      - dependency-name: "@vuepress/*"
+        versions: [">=3.0.0"]
+      - dependency-name: "vue"
+        versions: [">=3.5.0"]
