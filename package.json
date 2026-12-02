@@ -39,7 +39,14 @@
     "license": "ISC",
     "dependencies": {
         "cross-env": "7.0.3",
-        "markdownlint-cli2": "0.14.0",
+        "markdownlint-cli2": "0.24.2",
         "prettier": "3.2.4"
+    },
+    "overrides": {
+        "websocket-driver": "0.8.3",
+        "serialize-javascript": "7.1.4",
+        "markdown-it": "14.3.3",
+        "webpack-dev-server": "6.1.0",
+        "webpack-dev-middleware": "7.4.6"
     }
 }
